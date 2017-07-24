@@ -7,4 +7,6 @@ Use symfony base libs\bundles to get similar behavior ?
 * [symfony/dependency-injection](https://packagist.org/packages/symfony/dependency-injection)
 * ?
 
+No, these will not help
+
 Set up and use env vars in order to define composer settings ?
